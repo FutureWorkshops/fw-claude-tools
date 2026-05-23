@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fw-xero": {
+      "type": "http",
+      "url": "https://xero-mcp.fws.io/mcp"
+    }
+  }
+}

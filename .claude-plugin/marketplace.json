@@ -1,0 +1,21 @@
+{
+  "name": "fw-plugins",
+  "owner": {
+    "name": "Future Workshops",
+    "email": "hello@futureworkshops.com"
+  },
+  "description": "Official Future Workshops Claude Code plugin marketplace.",
+  "version": "0.1.0",
+  "metadata": {
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "xero",
+      "source": "./plugins/xero",
+      "description": "FW Xero integration: hosted MCP connection plus a consolidated P&L skill across FW entities.",
+      "version": "0.1.0",
+      "category": "integrations"
+    }
+  ]
+}
