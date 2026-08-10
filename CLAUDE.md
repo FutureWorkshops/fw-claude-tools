@@ -27,8 +27,8 @@ Bump the relevant `version` field when shipping changes — installs only update
 From any other directory, add this checkout as a marketplace and install the plugin:
 
 ```
-/plugin marketplace add /Users/matt/Development/fw-plugins
-/plugin install <name>@fw-plugins
+/plugin marketplace add /path/to/your/clone
+/plugin install <name>@fw-claude-tools
 ```
 
 Then check `/mcp` for any servers the plugin should register and `/plugin` for the plugin itself.

@@ -12,8 +12,8 @@ FW Xero integration for Claude Code.
 From this marketplace:
 
 ```
-/plugin marketplace add FutureWorkshops/fw-plugins
-/plugin install xero@fw-plugins
+/plugin marketplace add FutureWorkshops/fw-claude-tools
+/plugin install xero@fw-claude-tools
 ```
 
 ## Notes

@@ -1,11 +1,11 @@
-# fw-plugins
+# fw-claude-tools
 
 The official Future Workshops Claude Code plugin marketplace.
 
 ## Add the marketplace
 
 ```
-/plugin marketplace add FutureWorkshops/fw-plugins
+/plugin marketplace add FutureWorkshops/fw-claude-tools
 ```
 
 Then browse / install via `/plugin`.
